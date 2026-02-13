@@ -1,0 +1,69 @@
+/* આખા પેજનું સ્ટ્રક્ચર */
+.wishlist-page-wrapper {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #ffffff;
+}
+
+/* સેન્ટર કન્ટેનર */
+.wishlist-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* આ હાઇટ ફૂટરને તેની જગ્યાએ જ રાખશે */
+  min-height: 75vh; 
+  padding: 20px;
+  flex: 1;
+}
+
+.wishlist-empty-content {
+  text-align: center;
+  max-width: 450px;
+  /* ફેરફાર: નેગેટિવ માર્જિન કાઢીને 20px થી 40px જેટલું પોઝિટિવ માર્જિન આપો */
+  /* આનાથી તમારું કન્ટેન્ટ સેજ નીચે આવશે */
+  margin-top: 10%; 
+  
+}
+
+.empty-heart-icon {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 20px;
+  color: #8e9196;
+}
+
+.empty-heart-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+.wishlist-title {
+  font-size: 32px;
+  font-weight: 700;
+  color: #1a1a1a;
+  margin-bottom: 15px;
+}
+
+.wishlist-text {
+  font-size: 16px;
+  color: #5e6267;
+  line-height: 1.5;
+  margin-bottom: 30px;
+}
+
+.find-favorites-button {
+  background-color: #00004d;
+  color: #ffffff;
+  padding: 12px 24px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.find-favorites-button:hover {
+  background-color: #000080;
+}

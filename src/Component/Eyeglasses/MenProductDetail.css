@@ -1,0 +1,513 @@
+/* Container styling - હેડરથી નીચે લાવવા માટે */
+.pd-container {
+    max-width: 1200px; /* સ્ટાન્ડર્ડ સાઈઝ */
+    margin: 150px auto 40px; /* auto બંને બાજુ સરખી જગ્યા છોડશે */
+    padding: 0 20px;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    /* padding-right: 15%;  <-- આ લાઈન કાઢી નાખવી */
+}
+
+
+/* Breadcrumb styling */
+.pd-breadcrumb {
+    font-size: 13px;
+    color: #888;
+    margin-bottom: 25px;
+}
+
+.pd-breadcrumb a {
+    text-decoration: none;
+    color: #666;
+}
+
+.pd-breadcrumb span {
+    color: #333;
+    font-weight: 500;
+}
+
+/* Main Content Layout */
+.pd-content {
+    display: flex;
+    gap: 60px;
+    align-items: flex-start;
+}
+
+/* --- Left Side: Single Image Per Line --- */
+.pd-image-grid {
+    display: flex;       /* Grid ને બદલે Flex નો ઉપયોગ */
+    flex-direction: column; /* ઈમેજ એકની નીચે એક આવે તે માટે */
+    gap: 20px;           /* બે ઈમેજ વચ્ચેની જગ્યા */
+    flex: 1.3;
+}
+
+.pd-image-item {
+    background-color: #f3f3f3;
+    border-radius: 10px;
+    overflow: hidden;
+    width: 100%;         /* ઈમેજ આખી પહોળાઈ લે તે માટે */
+}
+
+.pd-image-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+    mix-blend-mode: multiply;
+}
+
+/* Right Side: Product Info */
+.pd-details-section {
+    flex: 0.7;
+    position: sticky;
+    top: 100px;
+}
+
+.pd-header-row { 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: flex-start; 
+}
+
+.pd-brand {
+    font-size: 14px;
+    font-weight: 600;
+    color: #999;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+.pd-wishlist-icon { 
+    font-size: 24px; 
+    cursor: pointer; 
+    color: #666; 
+}
+
+.pd-name {
+    font-size: 26px;
+    font-weight: 600;
+    color: #1c1c1c;
+    margin-bottom: 10px;
+}
+
+.pd-size { 
+    color: #555; 
+    font-size: 15px; 
+    margin-bottom: 15px; 
+}
+
+/* Price Section */
+.pd-price-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 5px;
+}
+
+.pd-price {
+    font-size: 28px;
+    font-weight: 700;
+    color: #00a084;
+}
+
+.pd-old-price {
+    font-size: 18px;
+    color: #999;
+    text-decoration: line-through;
+}
+
+.pd-discount {
+    font-size: 16px;
+    color: #ff5252;
+    font-weight: 600;
+}
+
+.pd-stock { 
+    color: #16a34a; 
+    font-weight: 600; 
+    margin-bottom: 5px; 
+}
+
+.pd-tax-info {
+    font-size: 12px;
+    color: #888;
+    margin-bottom: 25px;
+}
+
+/* Selection Boxes */
+.pd-selection-box { margin-bottom: 25px; }
+
+.selection-label { 
+    font-weight: 600; 
+    font-size: 14px; 
+    margin-bottom: 10px; 
+    display: block;
+}
+
+.color-circle-active {
+    width: 50px;
+    height: 50px;
+    border: 2px solid #000;
+    border-radius: 50%;
+    overflow: hidden;
+    padding: 2px;
+    margin-bottom: 5px;
+}
+
+.color-circle-active img { 
+    width: 100%; 
+    height: 100%; 
+    object-fit: cover; 
+    border-radius: 50%; 
+}
+
+.selected-text { font-size: 12px; color: #888; }
+
+.lens-options { display: flex; gap: 10px; flex-wrap: wrap; }
+
+.lens-btn { 
+    border: 1px solid #ddd; 
+    background: white; 
+    padding: 8px 15px; 
+    border-radius: 20px; 
+    cursor: pointer;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.lens-btn.active { 
+    border-color: #000; 
+    background: #f9f9f9; 
+    font-weight: 600; 
+}
+
+/* Add to Cart Button */
+.pd-add-to-cart {
+    width: 100%;
+    padding: 16px;
+    background-color: #00a084;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+   
+    margin: 10px 0 10px;
+}
+
+.pd-add-to-cart:hover {
+    background-color: #00816a;
+}
+
+/* Specifications Grid (2 columns) */
+.pd-specifications {
+    border-top: 1px solid #eee;
+    padding-top: 10px;
+}
+
+.pd-specifications h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.pd-spec-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr; 
+    column-gap: 40px;
+    row-gap: 5px;
+}
+
+.spec-row {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+    border-bottom: 1px solid #f3f4f6;
+}
+
+.spec-row span:first-child {
+    color: #777;
+    font-size: 14px;
+}
+
+.spec-row span:last-child {
+    color: #333;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+/* Mobile responsive */
+@media (max-width: 900px) {
+    .pd-content { flex-direction: column; }
+    .pd-image-grid { width: 100%; }
+    .pd-spec-grid { grid-template-columns: 1fr; }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* --- Related Products Section Style (Same as Img 2) --- */
+
+.related-section {
+    width: 90%;
+    max-width: 1200px; 
+    margin: 30px auto; /* auto થી સેન્ટર થશે */
+    padding: 0 20px;
+}
+
+.related-header {
+    margin-bottom: 30px;
+    text-align: left;
+}
+
+.related-header h2 {
+    font-size: 26px;
+    font-weight: 700;
+    color: #1a202c;
+    margin-bottom: 5px;
+}
+
+.related-header p {
+    color: #718096;
+    font-size: 14px;
+}
+
+/* કેરોયુઝલ અને ગ્રીડ સેટિંગ */
+.related-carousel-wrapper {
+    display: flex;
+    align-items: center;
+    position: relative;
+    gap: 15px;
+}
+
+.related-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 કોલમ */
+    gap: 25px;
+    width: 100%;
+}
+
+.related-card {
+    background: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+/* ઈમેજ બોક્સ - ગ્રે બેકગ્રાઉન્ડ સાથે */
+.related-img-box {
+    background-color: #f1f3f4; /* ઈમેજ મુજબનું બેકગ્રાઉન્ડ */
+    border-radius: 12px;
+    width: 100%;
+    aspect-ratio: 4 / 3; /* પ્રોપર લંબાઈ-પહોળાઈ જાળવવા માટે */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    padding: 20px;
+}
+
+.related-img-box img {
+    max-width: 90%;
+    max-height: 85%;
+    object-fit: contain; /* ઈમેજ ખેંચાશે નહીં */
+    transition: transform 0.3s ease;
+}
+
+.related-card:hover img {
+    transform: scale(1.05); /* હોવર ઇફેક્ટ */
+}
+
+/* હાર્ટ આઈકોન (Wishlist) */
+.heart-icon-abs {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background: transparent;
+    font-size: 20px;
+    color: #4a5568;
+    cursor: pointer;
+}
+
+/* પ્રોડક્ટ ઇન્ફો */
+.related-info {
+    padding: 15px 5px;
+}
+
+.related-info h4 {
+    font-size: 16px;
+    font-weight: 600;
+    color: #2d3748;
+    margin: 0 0 8px 0;
+}
+
+.rel-prices {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.curr-p {
+    font-size: 17px;
+    font-weight: 700;
+    color: #111;
+}
+
+.old-p {
+    font-size: 13px;
+    color: #a0aec0;
+    text-decoration: line-through;
+}
+
+/* નેવિગેશન બટન્સ (Arrows) */
+.nav-btn {
+    background: #fff;
+    border: 1px solid #e2e8f0;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    font-size: 18px;
+    color: #4a5568;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    z-index: 10;
+}
+
+.nav-btn:hover {
+    background: #f7fafc;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .related-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .related-grid {
+        grid-template-columns: 1fr;
+    }
+    .nav-btn {
+        display: none; /* મોબાઈલમાં એરો કાઢી નાખવા */
+    }
+}
+
+
+
+
+
+
+
+
+/* Wrapper - keep full width, but control visible area */
+.related-carousel-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    margin-top: 30px;
+    padding: 0 60px;          
+    box-sizing: border-box;
+    overflow: hidden;         
+}
+
+/* The scrolling container - now stricter width control */
+.related-grid {
+    display: flex;
+    gap: 20px;
+    overflow-x: auto;       
+    scroll-behavior: smooth;
+    width: 100%;
+    padding: 10px 0;
+}
+
+/* Each card - force exactly 3 visible (with gaps) */
+.related-card {
+    flex: 0 0 calc((100% - 40px) / 3);   
+    min-width: calc((100% - 40px) / 3); 
+    max-width: calc((100% - 40px) / 3);
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    border-radius: 15px;
+    cursor: pointer;
+    box-sizing: border-box;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    scroll-snap-align: start;   /* optional: snap to start of each card */
+}
+
+.related-card:hover {
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    transform: translateY(-4px); /* slight lift on hover - nice touch */
+}
+
+/* Image box - fixed height for consistency */
+.related-img-box {
+    width: 100%;
+    height: 280px;            /* ← reduced a bit from 300px so text doesn't feel cramped */
+    background: #f1f3f6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.related-img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Navigation buttons - moved outside content area */
+.nav-btn-round {
+    position: absolute;
+    top: 50%;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 50%;
+    width: 48px;
+    height: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    z-index: 10;
+    font-size: 20px;          
+}
+
+.nav-btn-round.prev {
+    left: 0;                  
+}
+
+.nav-btn-round.next {
+    right: 0;                
+}
+
+.nav-btn-round:hover {
+    background: #090909;
+    color: white;
+    border-color: #111;
+ 
+}
+
+
+

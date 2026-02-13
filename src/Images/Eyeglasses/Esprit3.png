@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>eyeclic - Premium Eyewear, Sunglasses & Contact Lenses Online Store</title>
+    <meta name="description" content="Shop premium eyeglasses, sunglasses, and contact lenses at eyeclic. Designer brands like Ray-Ban, Police, Tommy Hilfiger, Opium, Calvin Klein, Carrera, Fila, Vogue. Free shipping, prescription lenses." />
+    <meta name="keywords" content="eyeglasses, sunglasses, contact lenses, prescription glasses, reading glasses, screen glasses, designer eyewear, Ray-Ban, Police, Tommy Hilfiger, Opium, Calvin Klein, Carrera, Fila, Vogue, premium eyewear, online glasses store, 3D try-on, prescription lenses, blue light glasses, progressive lenses, bifocal glasses, reading glasses, kids glasses, aviator sunglasses, wayfarer sunglasses, clubmaster sunglasses, eyeglass frames, sunglass frames, optical store, eye care, vision care, eyewear accessories, lens cleaning, frame repair, eye exam, optometrist, ophthalmologist" />
+    <meta name="author" content="eyeclic" />
+    <meta name="robots" content="index, follow" />
+    <meta name="language" content="English" />
+    <meta name="revisit-after" content="7 days" />
+    <meta name="distribution" content="global" />
+    <meta name="rating" content="general" />
+    <meta name="theme-color" content="#000000" />
+
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="eyeclic - Premium Eyewear, Sunglasses & Contact Lenses Online" />
+    <meta property="og:description" content="Shop premium eyeglasses, sunglasses, and contact lenses at eyeclic. Designer brands with free shipping." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://eyeclic.com" />
+    <meta property="og:image" content="https://eyeclic.com/assets/final-logo-18.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:site_name" content="eyeclic" />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Additional SEO Meta Tags -->
+    <meta name="geo.region" content="IN" />
+    <meta name="geo.placename" content="India" />
+    <meta name="geo.position" content="20.5937;78.9629" />
+    <meta name="ICBM" content="20.5937, 78.9629" />
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://eyeclic.com" />
+    
+    <!-- Structured Data for Organization -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "eyeclic",
+      "url": "https://eyeclic.com",
+      "logo": "https://eyeclic.com/assets/final-logo-18.png",
+      "description": "Premium eyewear, sunglasses, and contact lenses online store",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "IN"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "availableLanguage": "English"
+      },
+      "sameAs": [
+        "https://www.facebook.com/eyeclic",
+        "https://www.instagram.com/eyeclic",
+        "https://twitter.com/eyeclic"
+      ]
+    }
+    </script>
+
+    <!-- Structured Data for WebSite -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "eyeclic",
+      "url": "https://eyeclic.com",
+      "description": "Premium eyewear, sunglasses, and contact lenses online store",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://eyeclic.com/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+    </script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-JML25DB4FP"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-JML25DB4FP');
+    </script>
+  
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="favicon.png" />
+    <link rel="shortcut icon" type="image/png" href="favicon.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon.png" />
+    <script type="module" crossorigin src="/assets/index-BjmR4F0H.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-BAi8pYRL.css">
+  </head>
+
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

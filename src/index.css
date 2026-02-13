@@ -1,0 +1,73 @@
+/* Banner.css */
+.banner-container {
+  position: relative;
+  width: 100%;
+  max-width: 100vw; 
+  
+  /* Navbar absolute hovathi exact niche set karva mate */
+  margin-top: 105px; 
+  
+  /* --- VERTICAL SCROLL FIX --- */
+  /* Screen ni total height (100vh) mathi Navbar ni height minus kari nakhi */
+  /* Aa line thi page ma niche scroll nahi aave */
+  height: calc(100vh - 105px); 
+  
+  /* Desktop par image bau moti na thai jay te mate max-height limit */
+  max-height: 500px; 
+  
+  background-color: #000;
+  
+  /* Side scroll ane niche nu scroll bandh karva mate */
+  overflow: hidden; 
+  box-sizing: border-box;
+  display: block;
+}
+.App {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: hidden; /* સાઈડ સ્લાઈડરને કારણે પેજ પહોળું ના થઈ જાય તે માટે */
+}
+
+.banner-image-wrapper {
+  width: 100%;
+  height: 100%;
+}
+
+.main-banner-img {
+  width: 100%;
+  height: 100%;
+  
+  /* 'contain' vaparvathi akhi image screen ma fit thase (nothing cut) */
+  /* Jo tame 'cover' vaparsho to image thodi cut thase pan side scroll nahi aave */
+  object-fit: cover; 
+  
+  object-position: center;
+  display: block;
+}
+
+/* Navigation Arrows */
+.arrow-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  color: rgba(255, 255, 255, 0.4);
+  font-size: 3.5rem;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.left-arrow { left: 20px; }
+.right-arrow { right: 20px; }
+
+/* Mobile View Fix */
+@media (max-width: 768px) {
+  .banner-container {
+    margin-top: 135px; 
+    height: calc(100vh - 135px);
+    max-height: 250px;
+  }
+}

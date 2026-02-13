@@ -1,0 +1,32 @@
+.rayban-section {
+  padding: 40px 0;
+  width: 100%;
+}
+
+.rayban-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 0 5%;
+  margin-bottom: 25px;
+}
+
+.rayban-header .header-line {
+  height: 1px;
+  background-color: #e0e0e0;
+  flex-grow: 1;
+}
+
+.rayban-title {
+  font-size: 22px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #333;
+  white-space: nowrap;
+}
+
+.rayban-banner-box img {
+  width: 100%;
+  height: auto;
+  display: block;
+}

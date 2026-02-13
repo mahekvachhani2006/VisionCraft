@@ -1,0 +1,81 @@
+/* Remove horizontal scrollbar from the entire page */
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  width: 100%;
+}
+
+/* Main banner container */
+.banner-section {
+  position: relative;
+  width: 100%;
+  height: 550px;
+  background-color: #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  margin-top: 100px; 
+}
+
+/* Main banner image styling */
+.banner-img-main {
+  width: 100%;
+  height: 100%;
+  /* Cover the entire container while maintaining aspect ratio */
+  object-fit: cover;
+  /* Center the image (can change to 'top' if you want it aligned to the top) */
+  object-position: center; 
+  display: block;
+}
+
+/* Navigation arrows (left & right) */
+.nav-arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  color: rgba(255, 255, 255, 0.4);
+  font-size: 3.5rem;
+  cursor: pointer;
+  z-index: 20;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect for arrows */
+.nav-arrow:hover {
+  color: #fff;
+  scale: 1.1;
+}
+
+/* Position left and right arrows */
+.left-btn { left: 25px; }
+.right-btn { right: 25px; }
+
+/* Mobile responsive adjustments */
+@media (max-width: 768px) {
+  .banner-section {
+    height: 350px;          
+    margin-top: 0px;         
+  }
+}
+
+/* ────────────────────────────────────────────────
+   Additional / repeated styles (can be merged)
+───────────────────────────────────────────────── */
+
+/* Fade transition for smooth image change */
+.banner-img-main {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: opacity 0.5s ease-in-out; 
+}
+
+/* Ensure arrows stay above images and overlay */
+.nav-arrow {
+  z-index: 30; /
+}

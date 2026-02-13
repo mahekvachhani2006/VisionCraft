@@ -1,0 +1,161 @@
+/* --- Container and Layout --- */
+.men-eg-container {
+  padding: 0 60px;
+  font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: #fff;
+  /* margin-top: 25%;  */
+}
+
+.eg-breadcrumb {
+  margin-top: 9%;
+}
+
+/* --- Breadcrumb Styling (ઈમેજ મુજબ પ્રોપર લાઈન અને કલર) --- */
+.eg-breadcrumb {
+  padding: 5px 0;
+  font-size: 14px;
+  color: #888;
+  display: flex;
+  align-items: center;
+  background-color: #fff;
+  /* ઈમેજ મુજબ ડાબી બાજુથી થોડું એલાઈનમેન્ટ */
+  margin-left: 0;
+}
+
+.home-link {
+  color: #888;
+  cursor: pointer;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.home-link:hover {
+  color: #333;
+}
+t .separator {
+  color: #ccc;
+  margin: 0 10px;
+  font-weight: 300;
+}
+
+.current-page {
+  color: #444;
+  font-weight: 500;
+}
+/* --- Content Wrapper (મેઈન હોરીઝોન્ટલ લાઈન જે ઈમેજ 2 માં દેખાય છે) --- */
+.eg-content-wrapper {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* --- Sidebar Styling --- */
+.eg-sidebar {
+  width: 100px;
+  border-right: 1px solid #e21d1d;
+  padding: 40px 20px 20px 0;
+}
+
+.filter-group {
+  margin-bottom: 35%;
+}
+
+.filter-group h3 {
+  font-size: 14px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #333;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.eg-sidebar label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+  font-size: 14px;
+  color: #666;
+  cursor: pointer;
+}
+
+/* --- Main Section --- */
+.eg-main {
+  flex: 1;
+  padding: 25px 0 30px 45px; /* ઈમેજ મુજબ સાઈડબારથી પ્રોપર ડિસ્ટન્સ */
+}
+
+/* --- 🔥 Listing Bar (ઈમેજ મુજબનું ગ્રે/સિલ્વર બોક્સ) --- */
+.eg-listing-bar {
+  background: #fff;
+  border: 1px solid #f0f0f0;
+  margin-bottom: 25px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+/* Upper Row (Silver/Gray Background Box) */
+.bar-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 15px;
+}
+
+.product-count {
+  color: #666;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.sort-dropdown {
+  padding: 6px 12px;
+  border: 1px solid #d1d1d1;
+  border-radius: 4px;
+
+  background: white;
+  outline: none;
+  font-size: 13px;
+}
+
+/* --- Product Grid & Cards --- */
+.eg-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px; /* ઈમેજ મુજબ બે કાર્ડ વચ્ચે જગ્યા */
+}
+
+.eg-card {
+  border-radius: 8px;
+  overflow: hidden;
+  background: #f4f6f8;
+  position: relative;
+  transition:
+    transform 0.3s,
+    box-shadow 0.3s;
+  border: 1px solid #eee;
+}
+
+.eg-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.05);
+}
+
+.card-details {
+  background: #fff;
+  padding: 20px;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+}
+
+.new-price {
+  font-weight: 700;
+  font-size: 18px;
+  color: #000;
+}
+.discount {
+  color: #24a19c;
+  font-size: 13px;
+  font-weight: 600;
+}

@@ -1,0 +1,45 @@
+.mega-menu-container {
+  width: 100%;
+  background-color: #ffffff;
+  padding: 25px 0;
+  border-top: 1px solid #f0f0f0;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+  position: absolute;
+  left: 0;
+  z-index: 1000;
+}
+
+.mega-menu-content {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 40px;
+  gap: 100px;
+}
+
+.menu-column h3 {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1a1a3d;
+  margin-bottom: 18px;
+}
+
+.menu-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu-column li {
+  font-size: 13px;
+  color: #666;
+  padding: 5px 0;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.menu-column li:hover {
+  color: #fb923c;
+}

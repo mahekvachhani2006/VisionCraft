@@ -1,0 +1,54 @@
+.opium-section {
+  padding: 40px 0;
+  background-color: #fff;
+  width: 100%;
+}
+
+.opium-container {
+  width: 100%;
+  margin: 0 auto;
+}
+
+/* heading design */
+.opium-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 25px;
+  padding: 0 5%;
+}
+
+.opium-header .header-line {
+  height: 1px;
+  background-color: #e0e0e0;
+  flex-grow: 1;
+}
+
+.opium-title {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  color: #333;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.opium-banner-box {
+  width: 100%;
+  height: auto;
+  overflow: hidden;
+}
+
+.opium-banner-box img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+}
+
+@media (max-width: 768px) {
+  .opium-title {
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,59 @@
+.filter-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    padding: 10px 0;
+    border-bottom: 1px solid #f0f0f0;
+    margin-bottom: 10px;
+}
+
+.filter-header h3 {
+    font-size: 16px;
+    margin: 0;
+    color: #333;
+}
+
+/* Arrow Styling */
+.toggle-icon {
+    font-size: 18px;
+    font-weight: bold;
+    color: #666;
+    transition: transform 0.3s ease;
+}
+
+/* Direction logic */
+.toggle-icon.up {
+    transform: rotate(0deg);
+}
+
+.toggle-icon.down {
+    transform: rotate(180deg); /* Arrow niche ni baju thase */
+}
+
+.brand-list-container {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    max-height: 300px; /* Optional: Scrollbar mate */
+    overflow-y: auto;
+}
+
+
+/* Arrow Styling */
+.toggle-icon {
+    font-size: 14px; /* Image mujab size thodi nani kari */
+    font-weight: bold;
+    color: #666;
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+/* Jo arrow default upar hoy to niche mujab badlo */
+.toggle-icon.up {
+    transform: rotate(180deg); /* Have aa niche thase */
+}
+
+.toggle-icon.down {
+    transform: rotate(0deg);   /* Have aa upar thase */
+}

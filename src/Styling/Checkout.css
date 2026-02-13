@@ -1,0 +1,168 @@
+.checkout-container {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #fcfcfc;
+    min-height: 80vh;
+    font-family: sans-serif;
+}
+
+.checkout-title {
+    font-size: 32px;
+    font-weight: 800;
+    color: #000033;
+    margin-bottom: 5px;
+    margin-top: 6%;
+}
+
+.checkout-subtitle {
+    color: #666;
+    margin-bottom: 50px;
+}
+
+/* Stepper Styles */
+.stepper-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 900px;
+    margin: 0 auto 40px auto;
+}
+
+.step-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.step-number {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background-color: #e0e0e0;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.step-number.active {
+    background-color: #26b99a; /* Teal color from your image */
+}
+
+.step-label {
+    font-size: 14px;
+    color: #999;
+    font-weight: 500;
+}
+
+.step-label.active-text {
+    color: #26b99a;
+}
+
+.step-line {
+    width: 80px;
+    height: 1px;
+    background-color: #e0e0e0;
+    margin: 0 15px;
+}
+
+/* Empty Cart Card Styles */
+.empty-cart-card {
+    background: #fff;
+    border: 1px solid #f0f0f0;
+    border-radius: 15px;
+    padding: 40px 40px;
+    max-width: 1000px;
+    margin: 0 auto;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.02);
+}
+
+.cart-icon-circle {
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.empty-msg-title {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 5px;
+    height: 10px;
+}
+
+.empty-msg-text {
+    color: #777;
+    margin-bottom: 30px;
+}
+
+.continue-btn {
+    background-color: #26b99a;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.continue-btn:hover {
+    background-color: #1f967d;
+}
+
+
+
+
+
+
+
+
+
+
+
+/* Footer Buttons Container */
+.checkout-footer-btns {
+    display: flex;
+    justify-content: space-between; /* બટન્સને છેડે ગોઠવવા માટે */
+    max-width: 1070px; /* કાર્ડ કરતા થોડી વધારે વિડ્થ રાખી છે જેથી બટન્સ બહારની બાજુ જાય */
+    width: 95%; /* મોબાઈલ વ્યુ માટે સાઈઝ સેટ કરી */
+    margin: 20px auto 0 auto; /* ઉપરથી થોડી વધારે સ્પેસ આપી */
+    padding: 0 10px; /* સાઈડમાંથી થોડી જગ્યા રાખી જેથી કિનારીને અડી ન જાય */
+}
+
+.nav-btn {
+    padding: 12px 40px; /* બટન થોડા પહોળા કર્યા છે */
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+/* Previous Button Style */
+.previous-btn {
+    background-color: #fff;
+    color: #888;
+    border: 1px solid #e0e0e0;
+}
+
+.previous-btn:hover {
+    background-color: #f9f9f9;
+    color: #333;
+    border-color: #ccc;
+}
+
+/* Continue Button Style */
+.next-continue-btn {
+    background-color: #26b99a; /* થીમ કલર */
+    color: white;
+    border: none;
+}
+
+.next-continue-btn:hover {
+    background-color: #1f967d;
+    box-shadow: 0 4px 12px rgba(38, 185, 154, 0.25);
+    transform: translateY(-1px); /* હોવર ઇફેક્ટ */
+}

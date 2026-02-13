@@ -1,0 +1,109 @@
+.brand-slider-section {
+  padding: 60px 0;
+  background-color: #f9f9f9;
+}
+
+.slider-container {
+  max-width: 1300px;
+  margin: 0 auto;
+  position: relative;
+  /* બટન્સ માટે ડાબી-જમણી બાજુ પૂરતી જગ્યા રાખી છે */
+  padding: 0 80px; 
+}
+
+.logo-swiper {
+  width: 100%;
+  /* આ બટન્સને બોક્સની બહાર રાખવા માટે જરૂરી છે */
+  position: static !important; 
+}
+
+/* બ્રાન્ડ કાર્ડની ડિઝાઇન */
+.logo-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 150px;
+  background: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 15px;
+  padding: 25px;
+  transition: all 0.4s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
+}
+
+.logo-card img {
+  max-width: 100%;
+  max-height: 90px;
+  object-fit: contain;
+}
+
+/* --- Navigation Buttons (તમારા માર્કિંગ મુજબ બહાર સેટ કરવા માટે) --- */
+
+.swiper-button-next, 
+.swiper-button-prev {
+  /* ક્લિક કર્યા વગર પણ પ્રોપર દેખાવા માટે આ સેટિંગ્સ */
+  background: #ffffff !important;
+  color: #333333 !important;
+  opacity: 1 !important; 
+  visibility: visible !important;
+  display: flex !important;
+  
+  width: 50px !important;
+  height: 50px !important;
+  border-radius: 50% !important;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1) !important;
+  border: 1px solid #ddd !important;
+  
+  /* પોઝિશન સેન્ટર કરવા માટે */
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  position: absolute !important;
+  z-index: 100 !important;
+  
+  /* કોઈપણ લાલ કે બ્લુ હાઈલાઈટ દૂર કરવા */
+  outline: none !important;
+  -webkit-tap-highlight-color: transparent !important;
+}
+
+/* ડાબું બટન - સફેદ બોક્સની બહાર ડાબી બાજુ */
+.swiper-button-prev {
+  left: 15px !important; 
+}
+
+/* જમણું બટન - સફેદ બોક્સની બહાર જમણી બાજુ */
+.swiper-button-next {
+  right: 15px !important;
+}
+
+/* એરો આઈકોન (❮ ❯) ની સાઈઝ */
+.swiper-button-next:after, 
+.swiper-button-prev:after {
+  font-size: 14px !important;
+  font-weight: 900px !important;
+}
+
+.swiper-button-next:hover, 
+.swiper-button-prev:hover {
+  background: #000000 !important;
+  color: #ffffff !important;
+  border-color: #000 !important;
+}
+
+.swiper-button-disabled {
+  opacity: 0.5 !important;
+  cursor: not-allowed !important;
+  pointer-events: none !important;
+}
+
+
+@media (max-width: 768px) {
+  .slider-container {
+    padding: 0 50px;
+  }
+  .swiper-button-prev { left: 0px !important; }
+  .swiper-button-next { right: 0px !important; }
+  .swiper-button-next, .swiper-button-prev {
+    width: 40px !important;
+    height: 40px !important;
+  }
+}

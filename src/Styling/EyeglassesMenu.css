@@ -1,0 +1,57 @@
+/* background shadow */
+.mega-menu-container {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  background-color: #ffffff;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  z-index: 1000;
+  padding: 30px 0;
+  border-top: 1px solid #eee;
+}
+
+/* colum flex */
+.mega-menu-content {
+  display: flex; 
+  justify-content: flex-start;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 50px;
+  gap: 60px; 
+}
+
+/* all coulm heading */
+.menu-column h3 {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1a1a3d;
+  margin-bottom: 15px;
+}
+
+.menu-column ul {
+  list-style: none; 
+  padding: 0;
+  margin: 0;
+}
+
+.menu-column li {
+  font-size: 13px;
+  color: #666;
+  padding: 5px 0;
+  cursor: pointer;
+  white-space: nowrap;}
+
+
+/* brand colum 3 --- */
+.brands-column ul {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  column-gap: 40px;
+  row-gap: 2px;
+  min-width: 450px;
+}
+
+.menu-column li:hover {
+  color: #000;
+}
